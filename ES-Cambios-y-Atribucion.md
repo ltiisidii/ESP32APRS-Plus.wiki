@@ -8,7 +8,7 @@
 |---|---|
 | Proyecto original | [nakhonthai/ESP32APRS_Audio](https://github.com/nakhonthai/ESP32APRS_Audio) |
 | Autor original | Somkiat Nakhonthai, **HS5TQA** (Atten), Bangkok, Tailandia |
-| Fork | [ltiisidii/ESP32APRS_Audio](https://github.com/ltiisidii/ESP32APRS_Audio), mantenido por Jonatan, **LU6EWB** |
+| Fork | [ltiisidii/ESP32APRS-Plus](https://github.com/ltiisidii/ESP32APRS-Plus), mantenido por Jonatan, **LU6EWB** |
 | Base del fork | Firmware original **V1.8**, commit `9a41b72` (2026-07-12); primer commit del fork 2026-10-08 |
 | Licencia | GNU General Public License v3 (sin cambios) |
 

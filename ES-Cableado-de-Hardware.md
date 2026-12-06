@@ -91,7 +91,7 @@ pin SQL configurado pero sin conectar lee una entrada flotante y la estación pu
 
 ## Placa ESP32DR SA868
 
-Esquemático: [`doc/ESP32DR_SA868/ESP32DR_SA868_sch.pdf`](https://github.com/ltiisidii/ESP32APRS_Audio/blob/master/doc/ESP32DR_SA868/ESP32DR_SA868_sch.pdf)
+Esquemático: [`doc/ESP32DR_SA868/ESP32DR_SA868_sch.pdf`](https://github.com/ltiisidii/ESP32APRS-Plus/blob/master/doc/ESP32DR_SA868/ESP32DR_SA868_sch.pdf)
 (rev 1.0, 2021-11-12, HS5TQA). Entorno de compilación: `esp32-sh1106`.
 
 Lo que muestra el esquemático:
@@ -119,7 +119,7 @@ conector de 4 pines de esta placa).
 
 ## ESP32DR Simple (radio externa)
 
-Esquemático: [`doc/ESP32DR_Simple_Schematic.pdf`](https://github.com/ltiisidii/ESP32APRS_Audio/blob/master/doc/ESP32DR_Simple_Schematic.pdf).
+Esquemático: [`doc/ESP32DR_Simple_Schematic.pdf`](https://github.com/ltiisidii/ESP32APRS-Plus/blob/master/doc/ESP32DR_Simple_Schematic.pdf).
 Placa de 64×58 mm de una sola faz para un ESP32 DOIT DevKit, con un conector RJ11 de 6 pines hacia la
 radio, transistor de PTT 2N3904, RP1 (10 kΩ, nivel de RX) y RP2 (1 kΩ, nivel de TX).
 

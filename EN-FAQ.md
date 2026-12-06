@@ -62,7 +62,7 @@ this fork are ignored.
 No. See [Security and Reliability](EN-Security-and-Reliability): use a VPN.
 
 ### Where do I report a problem?
-In the GitHub issues of [ltiisidii/ESP32APRS_Audio](https://github.com/ltiisidii/ESP32APRS_Audio/issues),
+In the GitHub issues of [ltiisidii/ESP32APRS-Plus](https://github.com/ltiisidii/ESP32APRS-Plus/issues),
 with the firmware version, the board, what Diagnostics shows, and a serial log if possible.
 
 ## Related pages

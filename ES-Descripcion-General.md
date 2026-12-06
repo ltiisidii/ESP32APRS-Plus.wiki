@@ -4,7 +4,7 @@
 
 ## Qué es
 
-ESP32APRS_Audio convierte una placa ESP32 y una radio de FM en una estación APRS completa. El ESP32
+ESP32APRS-Plus convierte una placa ESP32 y una radio de FM en una estación APRS completa. El ESP32
 muestrea el audio de recepción con su ADC, lo demodula por software y genera él mismo el audio de
 transmisión (salida sigma-delta, filtrada a analógica). No usa un chip TNC externo.
 

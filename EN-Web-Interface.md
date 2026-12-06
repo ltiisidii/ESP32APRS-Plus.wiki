@@ -7,7 +7,7 @@ small offline application: plain HTML, CSS and JavaScript stored gzip-compressed
 (`web/`, packed by `tools/embed_web.py`). It loads no fonts, scripts or frameworks from the Internet.
 The pages talk to the firmware through a JSON API (`src/webapi.cpp`).
 
-![Dashboard](https://raw.githubusercontent.com/ltiisidii/ESP32APRS_Audio/master/docs/images/ui-dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/ltiisidii/ESP32APRS-Plus/master/docs/images/ui-dashboard.png)
 
 ## Access
 
@@ -94,9 +94,9 @@ curl -u admin:yourpassword http://192.168.4.1/api/config
 
 | | |
 |---|---|
-| ![TNC2 terminal](https://raw.githubusercontent.com/ltiisidii/ESP32APRS_Audio/master/docs/images/ui-terminal.png) | ![Radio](https://raw.githubusercontent.com/ltiisidii/ESP32APRS_Audio/master/docs/images/ui-radio.png) |
-| ![iGate](https://raw.githubusercontent.com/ltiisidii/ESP32APRS_Audio/master/docs/images/ui-igate.png) | ![Objects](https://raw.githubusercontent.com/ltiisidii/ESP32APRS_Audio/master/docs/images/ui-objects.png) |
-| ![Modules](https://raw.githubusercontent.com/ltiisidii/ESP32APRS_Audio/master/docs/images/ui-modules.png) | |
+| ![TNC2 terminal](https://raw.githubusercontent.com/ltiisidii/ESP32APRS-Plus/master/docs/images/ui-terminal.png) | ![Radio](https://raw.githubusercontent.com/ltiisidii/ESP32APRS-Plus/master/docs/images/ui-radio.png) |
+| ![iGate](https://raw.githubusercontent.com/ltiisidii/ESP32APRS-Plus/master/docs/images/ui-igate.png) | ![Objects](https://raw.githubusercontent.com/ltiisidii/ESP32APRS-Plus/master/docs/images/ui-objects.png) |
+| ![Modules](https://raw.githubusercontent.com/ltiisidii/ESP32APRS-Plus/master/docs/images/ui-modules.png) | |
 
 ## Related pages
 

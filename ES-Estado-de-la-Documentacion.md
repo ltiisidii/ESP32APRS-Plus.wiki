@@ -7,7 +7,7 @@ posterior a la versión 1.8d (pull requests hasta el #64).
 
 ## Método
 
-- Cada página se escribió a partir del código fuente de `ltiisidii/ESP32APRS_Audio` (`src/`, `include/`,
+- Cada página se escribió a partir del código fuente de `ltiisidii/ESP32APRS-Plus` (`src/`, `include/`,
   `lib/`, `web/`, `platformio.ini`, workflow de CI) y de los documentos del repositorio (README,
   `docs/test-plan.md`, `test/host/README.md`, esquemáticos en `doc/`).
 - Las afirmaciones sobre el comportamiento citan el archivo y la función de donde salen.

@@ -2,12 +2,15 @@
 
 # Installation and Firmware Flashing
 
+> **Easiest way: the [web installer](https://ltiisidii.github.io/ESP32APRS-Plus/).** Plug the board in by USB, open the page in Chrome or Edge,
+> pick the version and your board and press *Install*. No tools to install. The steps below do the same by hand.
+
 ## Prerequisites
 
 - A supported board (see [Supported Hardware](EN-Supported-Hardware)) and a USB data cable.
 - A computer with Chrome or Edge (for the browser flasher), or Python with `esptool`.
 - The firmware files for your board from the
-  [Releases page](https://github.com/ltiisidii/ESP32APRS_Audio/releases).
+  [Releases page](https://github.com/ltiisidii/ESP32APRS-Plus/releases).
 
 ## 1. Pick the files for your board
 

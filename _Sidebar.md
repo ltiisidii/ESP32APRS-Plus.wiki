@@ -1,4 +1,4 @@
-### [🇬🇧 English](Home)
+### [English](Home)
 
 **Getting started**
 - [Home](Home)
@@ -38,7 +38,7 @@
 
 ---
 
-### [🇪🇸 Español](ES-Inicio)
+### [Español](ES-Inicio)
 
 <details>
 <summary>Páginas en español</summary>

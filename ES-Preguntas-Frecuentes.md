@@ -64,7 +64,7 @@ agregadas por este fork se ignoran.
 No. Ver [Seguridad y confiabilidad](ES-Seguridad-y-Confiabilidad): usá una VPN.
 
 ### ¿Dónde reporto un problema?
-En los issues de GitHub de [ltiisidii/ESP32APRS_Audio](https://github.com/ltiisidii/ESP32APRS_Audio/issues),
+En los issues de GitHub de [ltiisidii/ESP32APRS-Plus](https://github.com/ltiisidii/ESP32APRS-Plus/issues),
 con la versión del firmware, la placa, lo que muestra Diagnostics y, si es posible, un log serie.
 
 ## Páginas relacionadas

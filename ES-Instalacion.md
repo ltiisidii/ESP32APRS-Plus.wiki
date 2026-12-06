@@ -2,12 +2,15 @@
 
 # Instalación y grabación del firmware
 
+> **La forma más fácil: el [instalador web](https://ltiisidii.github.io/ESP32APRS-Plus/).** Conectá la placa por USB, abrí la página en Chrome o Edge,
+> elegí la versión y tu placa y tocá *Install*. No hay que instalar nada. Los pasos de abajo hacen lo mismo a mano.
+
 ## Requisitos
 
 - Una placa soportada (ver [Hardware soportado](ES-Hardware-Soportado)) y un cable USB de datos.
 - Una computadora con Chrome o Edge (para el grabador web), o Python con `esptool`.
 - Los archivos de firmware de tu placa, de la
-  [página de Releases](https://github.com/ltiisidii/ESP32APRS_Audio/releases).
+  [página de Releases](https://github.com/ltiisidii/ESP32APRS-Plus/releases).
 
 ## 1. Elegí los archivos de tu placa
 

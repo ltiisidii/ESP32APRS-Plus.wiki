@@ -4,7 +4,7 @@
 
 ## What it is
 
-ESP32APRS_Audio turns an ESP32 board and an FM radio into a complete APRS station. The ESP32 samples the
+ESP32APRS-Plus turns an ESP32 board and an FM radio into a complete APRS station. The ESP32 samples the
 radio's receive audio with its ADC, demodulates it in software, and generates the transmit audio itself
 (sigma-delta output, filtered to analog). No external TNC chip is used.
 

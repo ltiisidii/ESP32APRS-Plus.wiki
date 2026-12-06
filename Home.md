@@ -1,14 +1,14 @@
 **English** | [Español](ES-Inicio)
 
-# ESP32APRS_Audio Wiki
+# ESP32APRS-Plus Wiki
 
-ESP32APRS_Audio is an APRS station for Espressif ESP32 chips with a **software modem**: the ESP32 itself
+ESP32APRS-Plus is an APRS station for Espressif ESP32 chips with a **software modem**: the ESP32 itself
 generates and decodes the AFSK audio, so the only radio interface needed is speaker audio in, microphone
 audio out, and a PTT line. One board can work as an **iGate**, a **digipeater**, a **tracker**, a
 **weather station** and a **telemetry** source, configured from a web browser.
 
 This wiki documents the fork maintained by Jonatan, LU6EWB:
-[ltiisidii/ESP32APRS_Audio](https://github.com/ltiisidii/ESP32APRS_Audio). The firmware was created by
+[ltiisidii/ESP32APRS-Plus](https://github.com/ltiisidii/ESP32APRS-Plus). The firmware was created by
 Somkiat Nakhonthai, HS5TQA ([nakhonthai/ESP32APRS_Audio](https://github.com/nakhonthai/ESP32APRS_Audio)).
 The fork aims at stations that run unattended for long periods (for example a hilltop digipeater or iGate).
 
@@ -71,7 +71,7 @@ The fork aims at stations that run unattended for long periods (for example a hi
 ## Licence and credits
 
 The firmware is free software under the **GNU General Public License v3**
-([LICENSE](https://github.com/ltiisidii/ESP32APRS_Audio/blob/master/LICENSE)). The original firmware and
+([LICENSE](https://github.com/ltiisidii/ESP32APRS-Plus/blob/master/LICENSE)). The original firmware and
 the ESP32DR hardware designs are the work of
 [HS5TQA](https://github.com/nakhonthai/ESP32APRS_Audio). The modem derives from
 [vp-digi](https://github.com/sq8vps/vp-digi) (SQ8VPS); other credits are in

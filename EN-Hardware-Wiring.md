@@ -87,7 +87,7 @@ unconnected SQL pin reads a floating input and the station may never decode anyt
 
 ## ESP32DR SA868 board
 
-Schematic: [`doc/ESP32DR_SA868/ESP32DR_SA868_sch.pdf`](https://github.com/ltiisidii/ESP32APRS_Audio/blob/master/doc/ESP32DR_SA868/ESP32DR_SA868_sch.pdf)
+Schematic: [`doc/ESP32DR_SA868/ESP32DR_SA868_sch.pdf`](https://github.com/ltiisidii/ESP32APRS-Plus/blob/master/doc/ESP32DR_SA868/ESP32DR_SA868_sch.pdf)
 (rev 1.0, 2021-11-12, HS5TQA). Build environment: `esp32-sh1106`.
 
 What the schematic shows:
@@ -114,7 +114,7 @@ header on this board).
 
 ## ESP32DR Simple (external radio)
 
-Schematic: [`doc/ESP32DR_Simple_Schematic.pdf`](https://github.com/ltiisidii/ESP32APRS_Audio/blob/master/doc/ESP32DR_Simple_Schematic.pdf).
+Schematic: [`doc/ESP32DR_Simple_Schematic.pdf`](https://github.com/ltiisidii/ESP32APRS-Plus/blob/master/doc/ESP32DR_Simple_Schematic.pdf).
 A 64×58 mm single-sided board for an ESP32 DOIT DevKit, with a 6-pin RJ11 jack to the radio, a 2N3904 PTT
 transistor, RP1 (10 kΩ, RX level) and RP2 (1 kΩ, TX level).
 

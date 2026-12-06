@@ -11,8 +11,8 @@
 ## Get the code
 
 ```bash
-git clone https://github.com/ltiisidii/ESP32APRS_Audio.git
-cd ESP32APRS_Audio
+git clone https://github.com/ltiisidii/ESP32APRS-Plus.git
+cd ESP32APRS-Plus
 ```
 
 ## Build one environment

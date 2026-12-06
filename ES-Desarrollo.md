@@ -68,13 +68,13 @@ Resultados publicados (de `test/host/README.md`, solo el demodulador, no la etap
 
 ### Plan de pruebas en hardware
 
-[`docs/test-plan.md`](https://github.com/ltiisidii/ESP32APRS_Audio/blob/master/docs/test-plan.md):
+[`docs/test-plan.md`](https://github.com/ltiisidii/ESP32APRS-Plus/blob/master/docs/test-plan.md):
 decodificación con el CD de WA8LMF en la unidad real, funcionamiento prolongado, estrés y recuperación,
 entorno físico, y una comparación lado a lado en el campo con un TNC dedicado (Kantronics KPC-3+).
 
 ## Cómo se hacen los cambios en este fork
 
-- Un tema por rama y pull request, contra `master` de **ltiisidii/ESP32APRS_Audio** (revisá el *base
+- Un tema por rama y pull request, contra `master` de **ltiisidii/ESP32APRS-Plus** (revisá el *base
   repository* al abrir un pull request: en un fork, el valor por defecto es el proyecto original).
 - Los 13 entornos tienen que compilar (CI lo verifica) y los tests de host tienen que pasar.
 - Comentarios del código y documentación del repositorio en inglés.
@@ -93,7 +93,7 @@ entorno físico, y una comparación lado a lado en el campo con un TNC dedicado 
 
 ## Mantener esta wiki
 
-La wiki es un repositorio Git aparte: `https://github.com/ltiisidii/ESP32APRS_Audio.wiki.git`.
+La wiki es un repositorio Git aparte: `https://github.com/ltiisidii/ESP32APRS-Plus.wiki.git`.
 
 - Los nombres de página son planos: `EN-<Topic>.md` y `ES-<Tema>.md`; `Home.md` (inglés) y `ES-Inicio.md`
   (español) son las portadas; `_Sidebar.md` y `_Footer.md` son comunes.

@@ -7,7 +7,7 @@ How this wiki was written, what it covers, and what is still unverified. Updated
 
 ## Method
 
-- Every page was written from the source code of `ltiisidii/ESP32APRS_Audio` (`src/`, `include/`, `lib/`,
+- Every page was written from the source code of `ltiisidii/ESP32APRS-Plus` (`src/`, `include/`, `lib/`,
   `web/`, `platformio.ini`, CI workflow) and the documents in the repository (README, `docs/test-plan.md`,
   `test/host/README.md`, schematics in `doc/`).
 - Statements about behaviour cite the file and function they come from.
